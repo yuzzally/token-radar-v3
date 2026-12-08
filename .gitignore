@@ -1,0 +1,6 @@
+out/
+out2/
+transcripts.tar.gz
+muse-usage.jsonl
+prompt.txt
+notes-*.md
